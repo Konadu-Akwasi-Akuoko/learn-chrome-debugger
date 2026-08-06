@@ -81,7 +81,7 @@ export function CartItem({ item }: CartItemProps) {
           <button
             onClick={(e) => {
               e.stopPropagation();
-              decrementQuantity(item.id);
+              incrementQuantity(item.id);
             }}
             className="flex h-8 w-8 items-center justify-center rounded-lg border border-zinc-300 text-zinc-600 hover:bg-zinc-100 dark:border-zinc-600 dark:text-zinc-400 dark:hover:bg-zinc-700"
           >

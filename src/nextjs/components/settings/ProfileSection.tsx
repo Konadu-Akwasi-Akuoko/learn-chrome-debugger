@@ -36,8 +36,8 @@ export function ProfileSection() {
     } else {
       setValidationErrors((prev) => ({ ...prev, name: undefined }));
     }
-    setEmail(value);
-  };
+    setName(value);
+    setEmail("")  };
 
   const handleEmailChange = (value: string) => {
     if (!validateEmail(value)) {
